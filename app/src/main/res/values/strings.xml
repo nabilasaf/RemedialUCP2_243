@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">REMED_PAM</string>
+    <string name="title_home">Home</string>
+    <string name="entry_buku">Entry Buku</string>
+    <string name="detail_buku">Detail Buku</string>
+    <string name="title_edit_buku">Edit Data Buku</string>
+    <string name="title_hapus_buku">Hapus Data Buku</string>
+    <string name="title_confirm_hapus">Konfirmasi Hapus</string>
+    <string name="title_tambah_buku">Tambah Data Buku</string>
+    <string name="title_daftar_buku">Daftar Buku</string>
+
+</resources>

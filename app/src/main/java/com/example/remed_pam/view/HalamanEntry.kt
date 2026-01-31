@@ -30,7 +30,7 @@ fun HalamanEntry(
 
     Scaffold(
         topBar = {
-            AppBar(
+            BukuTopAppBar(
                 DestinasiEntry.titleRes,
                 true,
                 navigateBack

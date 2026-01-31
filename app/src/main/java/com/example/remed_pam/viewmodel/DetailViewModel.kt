@@ -6,14 +6,14 @@ import com.example.remed_pam.repositori.RepositoriPerpus
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.flow
 import kotlinx.coroutines.launch
-import kotlinx.coroutines.flow.Flow
-import kotlinx.coroutines.flow.flow
+
+
 
 class DetailViewModel(
     private val repo: RepositoriPerpus
 ) : ViewModel() {
 
-    fun getDetail(id: Int) = repo.getSemuaBukuDetail(id)
+    fun getDetail(id: Int) = repo.getBukuById(id)
 
     fun getBukuFisik(id: Int): Flow<List<com.example.remed_pam.modeldata.BukuFisik>> = flow {
          emit(repo.getBukuFisikByBukuId(id))

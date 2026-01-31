@@ -11,10 +11,13 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.example.remed_pam.view.route.DestinasiEdit
+import com.example.remed_pam.viewmodel.EditViewModel
+import com.example.remed_pam.modeldata.Buku
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -35,7 +38,7 @@ fun HalamanEdit(
 
     Scaffold(
         topBar = {
-            AppBar(
+            BukuTopAppBar(
                 DestinasiEdit.titleRes,
                 true,
                 navigateBack
@@ -49,18 +52,25 @@ fun HalamanEdit(
                 .padding(16.dp)
         ) {
 
-            OutlinedTextField(judul, { judul = it })
-            OutlinedTextField(judul, { judul = it })
-            OutlinedTextField(tahun, { tahun = it })
+            OutlinedTextField(
+                value = judul,
+                onValueChange = { judul = it },
+                label = { Text("Judul Buku") }
+            )
+            OutlinedTextField(
+                value = tahun,
+                onValueChange = { tahun = it },
+                label = { Text("Tahun") },
+                // keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number) // Good practice but maybe not critical now
+            )
 
             Button(
                 onClick = {
-                    /*
-                    viewModel.updateBuku(
-                        id, judul, penulis, tahun
-                    )
-                    */
-                    navigateBack()
+                    val tahunInt = tahun.toIntOrNull()
+                    if (judul.isNotBlank() && tahunInt != null) {
+                        viewModel.updateBuku(id, judul, tahunInt)
+                        navigateBack()
+                    }
                 }
             ) {
                 Text("Update")

@@ -21,7 +21,7 @@ class HomeViewModel(
     fun hapusKategori(id: Int, mode: String) {
         viewModelScope.launch {
             try {
-                repo.hapusKategori(id, mode)
+                repo.hapusKategoriSafely(id, mode)
             } catch (e: Exception) {
                 println("ERROR: ${e.message}")
             }

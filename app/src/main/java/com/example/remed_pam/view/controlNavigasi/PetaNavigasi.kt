@@ -9,13 +9,17 @@ import androidx.navigation.compose.composable
 import androidx.navigation.navArgument
 import com.example.remed_pam.view.HalamanDetail
 import com.example.remed_pam.view.HalamanEntry
+import com.example.remed_pam.view.HalamanEdit
 import com.example.remed_pam.view.HalamanHome
 import com.example.remed_pam.view.route.DestinasiDetailBuku
 import com.example.remed_pam.view.route.DestinasiEdit
 import com.example.remed_pam.view.route.DestinasiEntry
 import com.example.remed_pam.view.route.DestinasiHome
 import com.example.remed_pam.viewmodel.HomeViewModel
-import com.example.remed_pam.viewmodel.provider.PenyediaViewModel
+import com.example.remed_pam.viewmodel.EntryViewModel
+import com.example.remed_pam.viewmodel.DetailViewModel
+import com.example.remed_pam.viewmodel.EditViewModel
+import com.example.remed_pam.viewmodel.PenyediaViewModel
 
 @Composable
 fun PetaNavigasi(nav: NavHostController) {

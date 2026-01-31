@@ -15,6 +15,7 @@ import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import com.example.remed_pam.view.route.DestinasiDetailBuku
 import com.example.remed_pam.viewmodel.DetailViewModel
+import com.example.remed_pam.modeldata.Buku
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -34,7 +35,7 @@ fun HalamanDetail(
 
     Scaffold(
         topBar = {
-            AppBar(
+            BukuTopAppBar(
                 DestinasiDetailBuku.titleRes,
                 true,
                 navigateBack

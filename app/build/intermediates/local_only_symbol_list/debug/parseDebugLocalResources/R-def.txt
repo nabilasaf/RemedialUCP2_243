@@ -1,0 +1,29 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color purple_200
+color purple_500
+color purple_700
+color teal_200
+color teal_700
+color white
+dimen padding_large
+dimen padding_medium
+dimen padding_small
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+drawable loading_img
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string detail_buku
+string entry_buku
+string title_confirm_hapus
+string title_daftar_buku
+string title_edit_buku
+string title_hapus_buku
+string title_home
+string title_tambah_buku
+style Theme.REMED_PAM
+xml backup_rules
+xml data_extraction_rules

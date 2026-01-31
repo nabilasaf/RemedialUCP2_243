@@ -34,7 +34,7 @@ fun HalamanHome(
 
     Scaffold(
         topBar = {
-            AppBar(DestinasiHome.titleRes)
+            BukuTopAppBar(DestinasiHome.titleRes)
         },
         floatingActionButton = {
             FloatingActionButton(onClick = navigateToEntry) {
